@@ -1,0 +1,10 @@
+# Railway config for Pipecat IVR - Latency Optimized
+
+[build]
+builder = "dockerfile"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+restartPolicyType = "always"
+healthcheckPath = "/"
+healthcheckTimeout = 300
